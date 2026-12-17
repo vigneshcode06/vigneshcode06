@@ -217,12 +217,10 @@ function icon(canvas, key, x, y, size, options = {}) {
     ? `<path d="${esc(source.path)}" fill="${color}"/>`
     : fallbackIcon(key).replaceAll('currentColor', color);
   const classes = options.animate === false ? '' : `fade${options.className ? ` ${options.className}` : ''}`;
-  const attrs = [
-    `transform="translate(${fmt(x)} ${fmt(y)}) scale(${fmt(size / 24)})"`,
-  ];
+  const attrs = [];
   if (classes) attrs.push(`class="${classes}"`);
   if (options.animate !== false) attrs.push(`style="--i:${fmt(options.i ?? 0)}"`);
-  raw(canvas, `<g ${attrs.join(' ')}>${shape}</g>`);
+  raw(canvas, `<g transform="translate(${fmt(x)} ${fmt(y)}) scale(${fmt(size / 24)})"><g ${attrs.join(' ')}>${shape}</g></g>`);
 }
 
 async function subsetFor(characters) {
@@ -597,18 +595,17 @@ function buildStack(themeName, index) {
     const x = startX + column * (tile + gap);
     const y = 74 + row * (tile + 12);
     square(canvas, x, y, tile, activeTheme.card, {
-      i: itemIndex * 6,
+      animate: false,
       rx: 14,
       stroke: activeTheme.border,
-      strokeWidth: 2,
-      className: 'flip'
+      strokeWidth: 2
     });
-    icon(canvas, item.icon, x + 41, y + 24, 48, { i: itemIndex * 6 + 1, className: 'flip', color: activeTheme.squares[3] });
+    icon(canvas, item.icon, x + 41, y + 24, 48, { animate: false, color: activeTheme.squares[3] });
     text(canvas, x + tile / 2, y + 106, item.name, {
       size: 13,
       fill: activeTheme.text,
       anchor: 'middle',
-      i: itemIndex * 6 + 2
+      animate: false
     });
   });
   return renderSvg(canvas, themeName, durationFor(index));
