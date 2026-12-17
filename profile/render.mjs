@@ -603,7 +603,7 @@ function buildStack(themeName, index) {
       strokeWidth: 2,
       className: 'flip'
     });
-    icon(canvas, item.icon, x + 41, y + 24, 48, { i: itemIndex * 6 + 1, className: 'flip' });
+    icon(canvas, item.icon, x + 41, y + 24, 48, { i: itemIndex * 6 + 1, className: 'flip', color: activeTheme.squares[3] });
     text(canvas, x + tile / 2, y + 106, item.name, {
       size: 13,
       fill: activeTheme.text,
