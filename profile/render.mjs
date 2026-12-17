@@ -212,13 +212,13 @@ function resolveIcon(key) {
 
 function icon(canvas, key, x, y, size, options = {}) {
   const source = resolveIcon(key);
+  const color = options.color ?? activeTheme.text;
   const shape = source
-    ? `<path d="${esc(source.path)}" fill="currentColor"/>`
-    : fallbackIcon(key);
+    ? `<path d="${esc(source.path)}" fill="${color}"/>`
+    : fallbackIcon(key).replaceAll('currentColor', color);
   const classes = options.animate === false ? '' : `fade${options.className ? ` ${options.className}` : ''}`;
   const attrs = [
     `transform="translate(${fmt(x)} ${fmt(y)}) scale(${fmt(size / 24)})"`,
-    `color="${options.color ?? activeTheme.text}"`
   ];
   if (classes) attrs.push(`class="${classes}"`);
   if (options.animate !== false) attrs.push(`style="--i:${fmt(options.i ?? 0)}"`);
