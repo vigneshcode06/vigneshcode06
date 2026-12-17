@@ -6,6 +6,24 @@ import sharp from 'sharp';
 import subsetFont from 'subset-font';
 import * as simpleIcons from 'simple-icons';
 
+const iconAliases = {
+  siCss: ['siCss', 'siCss3'],
+  siHtml5: ['siHtml5'],
+  siJavascript: ['siJavascript'],
+  siGnubash: ['siGnubash', 'siBash'],
+  siGithub: ['siGithub'],
+  siGitlab: ['siGitlab'],
+  siMysql: ['siMysql'],
+  siKubernetes: ['siKubernetes'],
+  siDocker: ['siDocker'],
+  siLinux: ['siLinux'],
+  siPhp: ['siPhp'],
+  siPython: ['siPython'],
+  siInstagram: ['siInstagram'],
+  siLinkedin: ['siLinkedin'],
+  siAws: ['siAmazonwebservices', 'siAmazonaws', 'siAws']
+};
+
 const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, '..');
 const cardsDir = join(root, 'profile', 'cards');
@@ -171,8 +189,8 @@ function fallbackIcon(key) {
   if (key === 'fallback-envelope') {
     return '<rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>';
   }
-  if (key === 'fallback-cloud') {
-    return '<path d="M6.5 18.5h11a4 4 0 0 0 .4-8 6 6 0 0 0-11.5-1.3 4.7 4.7 0 0 0 .1 9.3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>';
+  if (key === 'fallback-cloud' || key === 'fallback-aws') {
+    return '<path d="M6 12.2c0-2 1.5-3.6 3.6-3.8A3.8 3.8 0 0 1 17 9.5c1.8.2 3.2 1.7 3.2 3.5 0 2-1.6 3.5-3.6 3.5H9.2A3.2 3.2 0 0 1 6 13.3z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.2 18.2c1.7 1 3.5 1.5 5.4 1.5 1.7 0 3.4-.4 4.9-1.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M16.2 16.8l1.8 1.5-2.2.7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>';
   }
   if (key === 'fallback-linkedin') {
     return '<rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="8" cy="8.5" r="1.3" fill="currentColor"/><path d="M8 11v7m4-7v7m0-3.6c0-2 1-3.4 2.7-3.4 1.6 0 2.3 1 2.3 3.4V18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>';
@@ -180,8 +198,20 @@ function fallbackIcon(key) {
   return '<rect x="4" y="4" width="16" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="3" fill="currentColor"/>';
 }
 
+function resolveIcon(key) {
+  if (!key) return null;
+  if (simpleIcons[key]) return simpleIcons[key];
+  const aliases = iconAliases[key] ?? iconAliases[key.replace(/^si/, 'si')] ?? [];
+  for (const alias of aliases) {
+    if (simpleIcons[alias]) return simpleIcons[alias];
+  }
+  const lower = key.toLowerCase();
+  const match = Object.keys(simpleIcons).find((name) => name.toLowerCase() === lower);
+  return match ? simpleIcons[match] : null;
+}
+
 function icon(canvas, key, x, y, size, options = {}) {
-  const source = simpleIcons[key];
+  const source = resolveIcon(key);
   const shape = source
     ? `<path d="${esc(source.path)}" fill="currentColor"/>`
     : fallbackIcon(key);
@@ -508,12 +538,12 @@ async function buildHeader(themeName, index) {
     for (let row = 0; row < config.header.pixelFont.rows; row += 1) {
       for (let column = 0; column < config.header.pixelFont.columns; column += 1) {
         const enabled = glyph[row][column] === '1';
-        const level = random() < 0.48 ? 0 : 1 + Math.floor(random() * 3);
+        const level = random() < 0.55 ? 0 : 1 + Math.floor(random() * 2);
         const x = offsetX + column * (pixel + pixelGap);
         const y = nameY + row * (pixel + pixelGap);
         square(canvas, x, y, pixel, activeTheme.squares[level], {
           i: (letterIndex * 35 + row * 5 + column) / 4,
-          opacity: enabled ? 0.55 : 0.95,
+          opacity: enabled ? 0 : 0.45,
           rx: 2.5
         });
         if (enabled) {
@@ -933,9 +963,11 @@ function linkedPicture(card, percent) {
 function groupedHtml(cards, percentMap, renderer) {
   const groups = [];
   let buffer = [];
+  let bufferLayout = null;
   const flush = () => {
     if (buffer.length) groups.push(`<p align="center">\n${buffer.join('\n')}\n</p>`);
     buffer = [];
+    bufferLayout = null;
   };
   for (const card of cards) {
     if (card.layout === 'full') {
@@ -943,6 +975,8 @@ function groupedHtml(cards, percentMap, renderer) {
       groups.push(`<p align="center">\n${renderer(card, percentMap.full)}\n</p>`);
       continue;
     }
+    if (bufferLayout && bufferLayout !== card.layout) flush();
+    bufferLayout = card.layout;
     buffer.push(renderer(card, percentMap[card.layout]));
     const size = card.layout === 'half' ? 2 : 4;
     if (buffer.length === size) flush();

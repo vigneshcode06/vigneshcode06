@@ -48,7 +48,7 @@
     { "name": "GitLab CI/CD", "icon": "siGitlab" },
     { "name": "Docker", "icon": "siDocker" },
     { "name": "Kubernetes", "icon": "siKubernetes" },
-    { "name": "AWS", "icon": "fallback-cloud" }
+    { "name": "AWS", "icon": "fallback-aws" }
   ],
   "projects": [
     {

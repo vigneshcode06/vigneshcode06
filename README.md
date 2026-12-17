@@ -72,6 +72,9 @@
 <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-traveloop-light.svg">
 <img src="profile/cards/project-traveloop-light.svg" alt="Traveloop repository card" width="49%" style="width:49%" loading="lazy">
 </picture></a>
+</p>
+
+<p align="center">
 <a href="https://www.instagram.com/vigneshvibes" target="_blank" rel="noreferrer"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-instagram-light.svg">
@@ -87,9 +90,6 @@
 <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-linkedin-light.svg">
 <img src="profile/cards/link-linkedin-light.svg" alt="LinkedIn link button" width="23%" style="width:23%" loading="lazy">
 </picture></a>
-</p>
-
-<p align="center">
 <a href="mailto:vigneshg0624@gmail.com" target="_blank" rel="noreferrer"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-email-light.svg">
