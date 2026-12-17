@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="100" viewBox="0 0 300 100" role="img" aria-labelledby="card-title card-desc" style="--dur:12s;--stagger:0.006s">
+<title id="card-title">LinkedIn link</title>
+<desc id="card-desc">Link to LinkedIn</desc>
+<defs></defs>
+<style>
+@font-face{font-family:JM;src:url(data:font/woff2;base64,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) format('woff2');font-weight:400;font-style:normal}
+text{font-family:JM,monospace;fill:#FBF3EC}
+.p,.fade,.flip,.drop,.branch{transform-box:fill-box;transform-origin:center}
+.sweep{opacity:0}
+.branch{stroke-dasharray:260;stroke-dashoffset:0}
+@keyframes cell{0%,83%{opacity:1;transform:scale(1)}84%,90%{opacity:0;transform:scale(.3)}91%{opacity:0;transform:scale(.3)}93%,100%{opacity:1;transform:scale(1)}}
+@keyframes fade{0%,83%{opacity:1;transform:translateY(0)}84%,90%{opacity:0;transform:translateY(-6px)}91%{opacity:0;transform:translateY(-6px)}94%,100%{opacity:1;transform:translateY(0)}}
+@keyframes flip{0%,83%{opacity:1;transform:scaleX(1)}84%,90%{opacity:0;transform:scaleX(.05)}91%{opacity:0;transform:scaleX(.05)}94%,100%{opacity:1;transform:scaleX(1)}}
+@keyframes drop{0%,83%{opacity:1;transform:translateY(0)}84%,90%{opacity:0;transform:translateY(-16px)}91%{opacity:0;transform:translateY(-16px)}94%,100%{opacity:1;transform:translateY(0)}}
+@keyframes branch{0%,83%{stroke-dashoffset:0}84%,90%{stroke-dashoffset:260}91%{stroke-dashoffset:260}97%,100%{stroke-dashoffset:0}}
+@keyframes sweep{0%,92%{opacity:0;transform:translateX(-120%)}94%{opacity:.35}98%{opacity:0;transform:translateX(120%)}100%{opacity:0;transform:translateX(-120%)}}
+@media (prefers-reduced-motion:no-preference){
+.p{animation:cell var(--dur) linear infinite;animation-delay:calc(var(--i,0)*var(--stagger))}
+.fade{animation:fade var(--dur) linear infinite;animation-delay:calc(var(--i,0)*var(--stagger))}
+.flip{animation:flip var(--dur) linear infinite;animation-delay:calc(var(--i,0)*var(--stagger))}
+.drop{animation:drop var(--dur) linear infinite;animation-delay:calc(var(--i,0)*var(--stagger))}
+.branch{animation:branch var(--dur) linear infinite}
+.sweep{animation:sweep var(--dur) linear infinite}
+}
+@media (prefers-reduced-motion:reduce){
+.p,.fade,.flip,.drop,.branch,.sweep{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}
+.sweep{opacity:0!important}
+}
+</style>
+<rect x="1" y="1" width="298" height="98" rx="18" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<g transform="translate(18 18) scale(1.833)" color="#FBF3EC" class="fade" style="--i:0"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="8" cy="8.5" r="1.3" fill="currentColor"/><path d="M8 11v7m4-7v7m0-3.6c0-2 1-3.4 2.7-3.4 1.6 0 2.3 1 2.3 3.4V18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></g>
+<text x="74" y="44" font-size="18" fill="#FBF3EC" class="fade" style="--i:3">LinkedIn</text>
+<text x="74" y="68" font-size="11" fill="#A98F8B" class="fade" style="--i:5">linkedin.com</text>
+</svg>

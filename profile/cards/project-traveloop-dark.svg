@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="300" viewBox="0 0 630 300" role="img" aria-labelledby="card-title card-desc" style="--dur:12s;--stagger:0.006s">
+<title id="card-title">Traveloop project</title>
+<desc id="card-desc">A travel management platform built to learn and deploy a real app on AWS with Docker and Kubernetes.</desc>
+<defs></defs>
+<style>
+@font-face{font-family:JM;src:url(data:font/woff2;base64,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) format('woff2');font-weight:400;font-style:normal}
+text{font-family:JM,monospace;fill:#FBF3EC}
+.p,.fade,.flip,.drop,.branch{transform-box:fill-box;transform-origin:center}
+.sweep{opacity:0}
+.branch{stroke-dasharray:260;stroke-dashoffset:0}
+@keyframes cell{0%,83%{opacity:1;transform:scale(1)}84%,90%{opacity:0;transform:scale(.3)}91%{opacity:0;transform:scale(.3)}93%,100%{opacity:1;transform:scale(1)}}
+@keyframes fade{0%,83%{opacity:1;transform:translateY(0)}84%,90%{opacity:0;transform:translateY(-6px)}91%{opacity:0;transform:translateY(-6px)}94%,100%{opacity:1;transform:translateY(0)}}
+@keyframes flip{0%,83%{opacity:1;transform:scaleX(1)}84%,90%{opacity:0;transform:scaleX(.05)}91%{opacity:0;transform:scaleX(.05)}94%,100%{opacity:1;transform:scaleX(1)}}
+@keyframes drop{0%,83%{opacity:1;transform:translateY(0)}84%,90%{opacity:0;transform:translateY(-16px)}91%{opacity:0;transform:translateY(-16px)}94%,100%{opacity:1;transform:translateY(0)}}
+@keyframes branch{0%,83%{stroke-dashoffset:0}84%,90%{stroke-dashoffset:260}91%{stroke-dashoffset:260}97%,100%{stroke-dashoffset:0}}
+@keyframes sweep{0%,92%{opacity:0;transform:translateX(-120%)}94%{opacity:.35}98%{opacity:0;transform:translateX(120%)}100%{opacity:0;transform:translateX(-120%)}}
+@media (prefers-reduced-motion:no-preference){
+.p{animation:cell var(--dur) linear infinite;animation-delay:calc(var(--i,0)*var(--stagger))}
+.fade{animation:fade var(--dur) linear infinite;animation-delay:calc(var(--i,0)*var(--stagger))}
+.flip{animation:flip var(--dur) linear infinite;animation-delay:calc(var(--i,0)*var(--stagger))}
+.drop{animation:drop var(--dur) linear infinite;animation-delay:calc(var(--i,0)*var(--stagger))}
+.branch{animation:branch var(--dur) linear infinite}
+.sweep{animation:sweep var(--dur) linear infinite}
+}
+@media (prefers-reduced-motion:reduce){
+.p,.fade,.flip,.drop,.branch,.sweep{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}
+.sweep{opacity:0!important}
+}
+</style>
+<rect x="1" y="1" width="628" height="298" rx="18" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<text x="30" y="40" font-size="12" fill="#A98F8B" class="fade" style="--i:0" letter-spacing="1.5">REPO / 03</text>
+<text x="30" y="74" font-size="28" fill="#FBF3EC" class="fade" style="--i:2">Traveloop</text>
+<text x="30" y="108" font-size="14" fill="#A98F8B" class="fade" style="--i:8">A travel management platform built to learn and deploy a</text>
+<text x="30" y="132" font-size="14" fill="#A98F8B" class="fade" style="--i:11">real app on AWS with Docker and Kubernetes.</text>
+<circle cx="36" cy="190" r="6" fill="#4F5D95" class="p" style="--i:20"/>
+<text x="50" y="195" font-size="14" fill="#FBF3EC" class="fade" style="--i:21">PHP</text>
+<rect x="30" y="214" width="26" height="26" rx="13" fill="#140A0B" class="p flip" style="--i:24" stroke="#2E1A1C" stroke-width="1.5"/>
+<rect x="30" y="214" width="66" height="26" rx="13" fill="none" stroke="#2E1A1C" stroke-width="1.5" class="flip" style="--i:24"/>
+<text x="63" y="232" font-size="12" fill="#A98F8B" class="fade" style="--i:26" text-anchor="middle">docker</text>
+<rect x="106" y="214" width="26" height="26" rx="13" fill="#140A0B" class="p flip" style="--i:29" stroke="#2E1A1C" stroke-width="1.5"/>
+<rect x="106" y="214" width="98" height="26" rx="13" fill="none" stroke="#2E1A1C" stroke-width="1.5" class="flip" style="--i:29"/>
+<text x="155" y="232" font-size="12" fill="#A98F8B" class="fade" style="--i:31" text-anchor="middle">kubernetes</text>
+<rect x="214" y="214" width="26" height="26" rx="13" fill="#140A0B" class="p flip" style="--i:34" stroke="#2E1A1C" stroke-width="1.5"/>
+<rect x="214" y="214" width="60" height="26" rx="13" fill="none" stroke="#2E1A1C" stroke-width="1.5" class="flip" style="--i:34"/>
+<text x="244" y="232" font-size="12" fill="#A98F8B" class="fade" style="--i:36" text-anchor="middle">aws</text>
+<rect x="284" y="214" width="26" height="26" rx="13" fill="#140A0B" class="p flip" style="--i:39" stroke="#2E1A1C" stroke-width="1.5"/>
+<rect x="284" y="214" width="66" height="26" rx="13" fill="none" stroke="#2E1A1C" stroke-width="1.5" class="flip" style="--i:39"/>
+<text x="317" y="232" font-size="12" fill="#A98F8B" class="fade" style="--i:41" text-anchor="middle">travel</text>
+</svg>

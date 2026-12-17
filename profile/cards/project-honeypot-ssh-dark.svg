@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="300" viewBox="0 0 630 300" role="img" aria-labelledby="card-title card-desc" style="--dur:13s;--stagger:0.006s">
+<title id="card-title">honeypot ssh project</title>
+<desc id="card-desc">A local SSH honeypot with a web GUI to create fake SSH users, capture login attempts, and monitor attacker sessions.</desc>
+<defs></defs>
+<style>
+@font-face{font-family:JM;src:url(data:font/woff2;base64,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) format('woff2');font-weight:400;font-style:normal}
+text{font-family:JM,monospace;fill:#FBF3EC}
+.p,.fade,.flip,.drop,.branch{transform-box:fill-box;transform-origin:center}
+.sweep{opacity:0}
+.branch{stroke-dasharray:260;stroke-dashoffset:0}
+@keyframes cell{0%,83%{opacity:1;transform:scale(1)}84%,90%{opacity:0;transform:scale(.3)}91%{opacity:0;transform:scale(.3)}93%,100%{opacity:1;transform:scale(1)}}
+@keyframes fade{0%,83%{opacity:1;transform:translateY(0)}84%,90%{opacity:0;transform:translateY(-6px)}91%{opacity:0;transform:translateY(-6px)}94%,100%{opacity:1;transform:translateY(0)}}
+@keyframes flip{0%,83%{opacity:1;transform:scaleX(1)}84%,90%{opacity:0;transform:scaleX(.05)}91%{opacity:0;transform:scaleX(.05)}94%,100%{opacity:1;transform:scaleX(1)}}
+@keyframes drop{0%,83%{opacity:1;transform:translateY(0)}84%,90%{opacity:0;transform:translateY(-16px)}91%{opacity:0;transform:translateY(-16px)}94%,100%{opacity:1;transform:translateY(0)}}
+@keyframes branch{0%,83%{stroke-dashoffset:0}84%,90%{stroke-dashoffset:260}91%{stroke-dashoffset:260}97%,100%{stroke-dashoffset:0}}
+@keyframes sweep{0%,92%{opacity:0;transform:translateX(-120%)}94%{opacity:.35}98%{opacity:0;transform:translateX(120%)}100%{opacity:0;transform:translateX(-120%)}}
+@media (prefers-reduced-motion:no-preference){
+.p{animation:cell var(--dur) linear infinite;animation-delay:calc(var(--i,0)*var(--stagger))}
+.fade{animation:fade var(--dur) linear infinite;animation-delay:calc(var(--i,0)*var(--stagger))}
+.flip{animation:flip var(--dur) linear infinite;animation-delay:calc(var(--i,0)*var(--stagger))}
+.drop{animation:drop var(--dur) linear infinite;animation-delay:calc(var(--i,0)*var(--stagger))}
+.branch{animation:branch var(--dur) linear infinite}
+.sweep{animation:sweep var(--dur) linear infinite}
+}
+@media (prefers-reduced-motion:reduce){
+.p,.fade,.flip,.drop,.branch,.sweep{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}
+.sweep{opacity:0!important}
+}
+</style>
+<rect x="1" y="1" width="628" height="298" rx="18" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<text x="30" y="40" font-size="12" fill="#A98F8B" class="fade" style="--i:0" letter-spacing="1.5">REPO / 01</text>
+<text x="30" y="74" font-size="28" fill="#FBF3EC" class="fade" style="--i:2">honeypot ssh</text>
+<text x="30" y="108" font-size="14" fill="#A98F8B" class="fade" style="--i:8">A local SSH honeypot with a web GUI to create fake SSH</text>
+<text x="30" y="132" font-size="14" fill="#A98F8B" class="fade" style="--i:11">users, capture login attempts, and monitor attacker</text>
+<text x="30" y="156" font-size="14" fill="#A98F8B" class="fade" style="--i:14">sessions.</text>
+<circle cx="36" cy="190" r="6" fill="#3572A5" class="p" style="--i:20"/>
+<text x="50" y="195" font-size="14" fill="#FBF3EC" class="fade" style="--i:21">Python</text>
+<rect x="30" y="214" width="26" height="26" rx="13" fill="#140A0B" class="p flip" style="--i:24" stroke="#2E1A1C" stroke-width="1.5"/>
+<rect x="30" y="214" width="122" height="26" rx="13" fill="none" stroke="#2E1A1C" stroke-width="1.5" class="flip" style="--i:24"/>
+<text x="91" y="232" font-size="12" fill="#A98F8B" class="fade" style="--i:26" text-anchor="middle">cybersecurity</text>
+<rect x="162" y="214" width="26" height="26" rx="13" fill="#140A0B" class="p flip" style="--i:29" stroke="#2E1A1C" stroke-width="1.5"/>
+<rect x="162" y="214" width="90" height="26" rx="13" fill="none" stroke="#2E1A1C" stroke-width="1.5" class="flip" style="--i:29"/>
+<text x="207" y="232" font-size="12" fill="#A98F8B" class="fade" style="--i:31" text-anchor="middle">blue-team</text>
+<rect x="262" y="214" width="26" height="26" rx="13" fill="#140A0B" class="p flip" style="--i:34" stroke="#2E1A1C" stroke-width="1.5"/>
+<rect x="262" y="214" width="138" height="26" rx="13" fill="none" stroke="#2E1A1C" stroke-width="1.5" class="flip" style="--i:34"/>
+<text x="331" y="232" font-size="12" fill="#A98F8B" class="fade" style="--i:36" text-anchor="middle">ethical-hacking</text>
+</svg>

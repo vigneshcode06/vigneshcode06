@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="180" viewBox="0 0 1280 180" role="img" aria-labelledby="card-title card-desc" style="--dur:14s;--stagger:0.006s">
+<title id="card-title">Footer</title>
+<desc id="card-desc">Git push origin main and everything up to date</desc>
+<defs></defs>
+<style>
+@font-face{font-family:JM;src:url(data:font/woff2;base64,d09GMgABAAAAAAnUABAAAAAAFAgAAAl3AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGjobHhyHGgZgP1NUQVReAHQRCAqTfI84C04AATYCJAOBGAQgBYQ+ByAMBxtaEFFUk1ZI9tWBbYhWA/8DrLDClEMbJ9Ya6BelMUoYvyu8lRiu+U/fpn/uzLKFGSzmGzMngrROzKv6SfpMjfapb56JEKJk2GbvO12iS/fEE4Sszb7HgiN4XBMGIVEISVD0eOJR/FCeNQurWzOZSdJ219N0ORUOwuNF6Qu+7N/1P0A+7PwvLMuEA5H/3e/V5n5MgclW51T1VLWyyr2kmPe4nFdAHIKaArQzjgAtkJyenVKb2rV0zUIGUjqpKmIE3LT2ve/dMQhgBgAAswZRENUXJiYeIskQC2uIXQgPy4BSACH2XmitrWcYRgoAqwKgSaswhV05qe/dsQCrSLQ+2K1BWDlYDQbozOzMO7cDof3F0TlYiRa/OMEZ2P9AsLAJEipStFgJ9VN9Unrdz25kp7NjzMGamF5mCpSeT6LnQbqZ1lEP073npdJLdyeuhg8HjBjWgADEiKgYQkzqvHqOhSpxztMeQ/Xw/kCcTdkrocKF7rPJmNL7sKaF1baMRu45MirMAXYpg016VEhhx6ETVUmC8lECREwEOWoa6QWEDxoSySLdwWoYrisBnDC2CsBRvgPEKN8JE8flNbSuokkRjRWr+mkvIATgTu1mlBasb7kQjFKuQGv4yCZDH7ANylHhzARkjLCXSxcM0WmipoDUENa4aJCjjEbYhYRTuGqn9wAw43hACMg/eEImeI/JGS/Ia+B+wQZMQ67DDz/I/VjSeMDFMG4IOzvAqYRazg7maHPmAkwQyvG62KSD1BDbsxRl7SSHDwMMB0cspe5wICYBnTyVUh46HQZg120fgG52fjpEURoABiZpcXLRrlUAJ2n2Nv77fwDhG0+OBnr48E2AzbF3ABoDQowYIBQHpGDnk1M7CMD/0B6AbCBpwqk4wmKfBPivsSh0OsCeADB5HToE6Bk6ND6wQnWYYsuT2HEKTa52XuOmLdll70Ag0Jp7zKR52/4s97WHbbfVFpttsiGSUkilgWx+SLt2D6AE2B/wX0CkMHDQGgspitEa1SBaGYZwAOZk7QZK+yQwD6XEyQhrtEiwRoiM8GBrpDU8NyTYYlXSpUajYjOpNps5mKJaTUqswpdpZmmwwEyg2sh/OV7fG28QP/rmm3J5ZQXi8g3h08EuVuTym0SCJI7oulNfS8yUsuCvaepjhaEJBlhEKC4j7HvFetXrUGBfpmUNu0gqWnd2Za8IFaN5yIbZNAteTpD663qDbJYNkssnWtwiHbmT6NFKG3aosuu6eB1pkIBcODojjc+f2s3kgixM4muPnDz6usOLjDyvo1t3vrlh/iZDOF/b3FL3dUTfiuFEVGoYPTFTOOG2cEj3uia62LDZXouXF7woa19We/1lrjd2mRpcNFFc+KAQvodx5IFS58oKfFNYDIeIC5IZwkxRR6SE912TF8WaS+pyk1x7yR1RF92VsF5ucLqlbBdcEnbeZTEjU+vJAqHZa9gHstCWjmQ2WAtZT6mOuG+6KeLcG7Nc0vnetb5v/bomJQj2dfMp1npG1q2Xw2efHeqP35wT5tznRu3Hvjdx/fWh59yQ6RwhGywJwZ5dkvCs+/x09ISUy7fgyMPCZsQC88b+r71bgqTwk8N+EFi4+fqP8oLhcAiCd8zNCs9al+85v//Bo2mAuJbeZx955IEbM8sG86M+O4nkwCMvpbPosx1850uhS5jUyYPA80P8wC8rb+aAAhNUaf2og9H6mptimIBa40OEgozFwiCqk2LY5ieBLEVW8F8PQI0/oAb/GowMdXVHBvv3GTS3jCokZEi6Y4p7MDAu1Dd7aFTeV6vXrndAF63u2SNTSeSvgcRHx/m3BiLj3JyrnSouTpi7hTwjowqLaVdbS7eRtlOrqCK70YRYuAouBRIoqNH66RdT6yMcgeR3wdCAjn8Ezqb9HSXp3FTcyrQgaKdsyI5qUsCW4/xhcUzoSIgU5lp77Wx/aLx/qj80rp8lp7XmFowaNneQfldz8zTOUYgyR8HiHw14n5ETo4qaUbfD7g7FhiaTkRYK6o3QDv2gn7++eB+f/OAsDxhBL1P4WJ4ilqtYaqe4Vd4i1hq74Tb39sab1VWvG3e0bW96XV19onEH8ApIb/yrA2yPJCZw0LDMEcAqrbkcKVKzBPVaEILLYGFbzAxI0AY8x3fomnwb5w6PDWylpR6sMrLu/euZ+c8Ed0uitsmAiAR3DCYIhkaVVMPhLtI1GB/rayAViOLMpo186pUZ+ca8TuJFUrHO3Nz0/lFnFs7paXN0+LBf0Bto30SG/4sEmjeCxgW72rOGcnBnW1dwIAxGOns67ex6fv16sv4F/4Klrat4IBaYNDHkJ36K5gxGyFGPmwlNmQi+nW7xzpq0pVoJq5dMn+TxHg7ccRw/vM+jC9zBSzR9Cc9wh3KfguUGDDGQlmIzXsNMkNuOXMQBAMjl8BkMhvpYMnc73j4DHIShW/jWjHT2iCz49cWvgvUsd6nt7MfRt//fxDfvkBJA0UTyN6nfpMvBv+BflHPcmV+kfZmG1Kmqdtp+afJk8n7HvuJ9Jd5xKP9J7jjFJg3dh1vQcuvqDNx4PC1tpqT41M74ogGc6DjdccKxbqk71LdnZk8xnPdudFA0a4mP+yhqDo7+4SGeC0w7pp4NFJ9cdRQ7Jigp5Wkn8iY/PYIW2to2yi/3tvDeVWC8PDlqx8DU77Pu7X7wJX7uy9/w69Sv0zH6nnnAVz0XkzCu1ThrctIaWpPzso77sueiNXe8IdjxqtaaguyrxIG4+MHExMH4uAGwOQiAKmXciYEDNgScwJa5iT4JAdiKknpOQchmW83vRs6/AuDdl2svrO/87ZVf/jatSpiHfwJQMQBA8BenBWxbgwMJBwFJeZrK1wkYg83ggUa3EzywgXQaTVBZa4t4oxwqBTqOA1r87wsM4MBu678dwLNVdNz6/xeg9Q1/s5Q9swUKAHz+2wAQIM0ZMLob6pLvjWMAyQeOmiYAD+MvyCCx3stgrF7K4GqcmaHIMZFhEK0nXZUlqQABZuE7KUNYZOtyiy/ZDgEYtGie14JOO3jNmTbKbdy0SVN26DJuhybbeE1bsF2vRQsW5Ro0btJOc7y2cRm3zXbTumFNkTzBC9kW8IbGi9A2RvBqfrSaVE++qbT1E27YbNGSvbZtkS1VKRBCM6zA+DYsWThsq0dnjBvFikY7gU+pyjYrJWNIscOSJKrkZ/akaS21GR2RZ/TY95Q/wd7mb7c3E5cmr4YiJZGZ99PqU04BAAA=) format('woff2');font-weight:400;font-style:normal}
+text{font-family:JM,monospace;fill:#FBF3EC}
+.p,.fade,.flip,.drop,.branch{transform-box:fill-box;transform-origin:center}
+.sweep{opacity:0}
+.branch{stroke-dasharray:260;stroke-dashoffset:0}
+@keyframes cell{0%,83%{opacity:1;transform:scale(1)}84%,90%{opacity:0;transform:scale(.3)}91%{opacity:0;transform:scale(.3)}93%,100%{opacity:1;transform:scale(1)}}
+@keyframes fade{0%,83%{opacity:1;transform:translateY(0)}84%,90%{opacity:0;transform:translateY(-6px)}91%{opacity:0;transform:translateY(-6px)}94%,100%{opacity:1;transform:translateY(0)}}
+@keyframes flip{0%,83%{opacity:1;transform:scaleX(1)}84%,90%{opacity:0;transform:scaleX(.05)}91%{opacity:0;transform:scaleX(.05)}94%,100%{opacity:1;transform:scaleX(1)}}
+@keyframes drop{0%,83%{opacity:1;transform:translateY(0)}84%,90%{opacity:0;transform:translateY(-16px)}91%{opacity:0;transform:translateY(-16px)}94%,100%{opacity:1;transform:translateY(0)}}
+@keyframes branch{0%,83%{stroke-dashoffset:0}84%,90%{stroke-dashoffset:260}91%{stroke-dashoffset:260}97%,100%{stroke-dashoffset:0}}
+@keyframes sweep{0%,92%{opacity:0;transform:translateX(-120%)}94%{opacity:.35}98%{opacity:0;transform:translateX(120%)}100%{opacity:0;transform:translateX(-120%)}}
+@media (prefers-reduced-motion:no-preference){
+.p{animation:cell var(--dur) linear infinite;animation-delay:calc(var(--i,0)*var(--stagger))}
+.fade{animation:fade var(--dur) linear infinite;animation-delay:calc(var(--i,0)*var(--stagger))}
+.flip{animation:flip var(--dur) linear infinite;animation-delay:calc(var(--i,0)*var(--stagger))}
+.drop{animation:drop var(--dur) linear infinite;animation-delay:calc(var(--i,0)*var(--stagger))}
+.branch{animation:branch var(--dur) linear infinite}
+.sweep{animation:sweep var(--dur) linear infinite}
+}
+@media (prefers-reduced-motion:reduce){
+.p,.fade,.flip,.drop,.branch,.sweep{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}
+.sweep{opacity:0!important}
+}
+</style>
+<rect x="1" y="1" width="1278" height="178" rx="18" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<text x="36" y="52" font-size="24" fill="#FBF3EC" class="fade" style="--i:0">git push origin main</text>
+<rect x="36" y="86" width="14" height="14" rx="3" fill="#FF5A5E" class="p" style="--i:0"/>
+<rect x="54" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:1.6"/>
+<rect x="72" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:3.2"/>
+<rect x="90" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:4.8"/>
+<rect x="108" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:6.4"/>
+<rect x="126" y="86" width="14" height="14" rx="3" fill="#FF5A5E" class="p" style="--i:8"/>
+<rect x="144" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:9.6"/>
+<rect x="162" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:11.2"/>
+<rect x="180" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:12.8"/>
+<rect x="198" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:14.4"/>
+<rect x="216" y="86" width="14" height="14" rx="3" fill="#FF5A5E" class="p" style="--i:16"/>
+<rect x="234" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:17.6"/>
+<rect x="252" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:19.2"/>
+<rect x="270" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:20.8"/>
+<rect x="288" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:22.4"/>
+<rect x="306" y="86" width="14" height="14" rx="3" fill="#FF5A5E" class="p" style="--i:24"/>
+<rect x="324" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:25.6"/>
+<rect x="342" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:27.2"/>
+<rect x="360" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:28.8"/>
+<rect x="378" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:30.4"/>
+<rect x="396" y="86" width="14" height="14" rx="3" fill="#FF5A5E" class="p" style="--i:32"/>
+<rect x="414" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:33.6"/>
+<rect x="432" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:35.2"/>
+<rect x="450" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:36.8"/>
+<rect x="468" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:38.4"/>
+<rect x="486" y="86" width="14" height="14" rx="3" fill="#FF5A5E" class="p" style="--i:40"/>
+<rect x="504" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:41.6"/>
+<rect x="522" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:43.2"/>
+<rect x="540" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:44.8"/>
+<rect x="558" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:46.4"/>
+<rect x="576" y="86" width="14" height="14" rx="3" fill="#FF5A5E" class="p" style="--i:48"/>
+<rect x="594" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:49.6"/>
+<rect x="612" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:51.2"/>
+<rect x="630" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:52.8"/>
+<rect x="648" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:54.4"/>
+<rect x="666" y="86" width="14" height="14" rx="3" fill="#FF5A5E" class="p" style="--i:56"/>
+<rect x="684" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:57.6"/>
+<rect x="702" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:59.2"/>
+<rect x="720" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:60.8"/>
+<rect x="738" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:62.4"/>
+<rect x="756" y="86" width="14" height="14" rx="3" fill="#FF5A5E" class="p" style="--i:64"/>
+<rect x="774" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:65.6"/>
+<rect x="792" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:67.2"/>
+<rect x="810" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:68.8"/>
+<rect x="828" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:70.4"/>
+<rect x="846" y="86" width="14" height="14" rx="3" fill="#FF5A5E" class="p" style="--i:72"/>
+<rect x="864" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:73.6"/>
+<rect x="882" y="86" width="14" height="14" rx="3" fill="#E1141A" class="p" style="--i:75.2"/>
+<text x="930" y="112" font-size="18" fill="#A98F8B" class="fade" style="--i:104">Everything up-to-date</text>
+</svg>

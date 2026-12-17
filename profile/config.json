@@ -1,0 +1,181 @@
+{
+  "github": {
+    "username": "vigneshcode06"
+  },
+  "header": {
+    "name": "VIGNESH",
+    "role": "Developer & Cloud Engineer",
+    "location": "Tamil Nadu, India",
+    "photo": "profile/photo.jpeg",
+    "pixelFont": {
+      "columns": 5,
+      "rows": 7
+    },
+    "photoGrid": {
+      "columns": 40,
+      "rows": 40
+    }
+  },
+  "about": [
+    {
+      "message": "building DevSecLabs",
+      "date": "today"
+    },
+    {
+      "message": "learning Kubernetes",
+      "date": "this week"
+    },
+    {
+      "message": "shipped DevSecLabs",
+      "date": "last month"
+    },
+    {
+      "message": "started coding",
+      "date": "2020"
+    }
+  ],
+  "stack": [
+    { "name": "Linux", "icon": "siLinux" },
+    { "name": "Bash", "icon": "siGnubash" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "PHP", "icon": "siPhp" },
+    { "name": "HTML", "icon": "siHtml5" },
+    { "name": "CSS", "icon": "siCss" },
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "MySQL", "icon": "siMysql" },
+    { "name": "Git", "icon": "siGit" },
+    { "name": "GitHub", "icon": "siGithub" },
+    { "name": "GitLab CI/CD", "icon": "siGitlab" },
+    { "name": "Docker", "icon": "siDocker" },
+    { "name": "Kubernetes", "icon": "siKubernetes" },
+    { "name": "AWS", "icon": "fallback-cloud" }
+  ],
+  "projects": [
+    {
+      "slug": "honeypot-ssh",
+      "name": "honeypot ssh",
+      "url": "https://github.com/vigneshcode06/honeypot_SSH",
+      "description": "A local SSH honeypot with a web GUI to create fake SSH users, capture login attempts, and monitor attacker sessions.",
+      "language": "Python",
+      "tags": ["cybersecurity", "blue-team", "ethical-hacking"]
+    },
+    {
+      "slug": "devseclabs",
+      "name": "devseclabs",
+      "url": "https://github.com/vigneshcode06/DevSecLab",
+      "description": "Browser-based cloud labs where students practice ethical hacking, CTFs, AWS, databases, and n8n without installing anything locally.",
+      "language": "PHP",
+      "tags": ["python", "devsecops"]
+    },
+    {
+      "slug": "traveloop",
+      "name": "Traveloop",
+      "url": "https://github.com/vigneshcode06/Odoo-x-KAHE-Hackathon-26",
+      "description": "A travel management platform built to learn and deploy a real app on AWS with Docker and Kubernetes.",
+      "language": "PHP",
+      "tags": ["docker", "kubernetes", "aws", "travel"]
+    }
+  ],
+  "links": [
+    {
+      "slug": "instagram",
+      "name": "Instagram",
+      "url": "https://www.instagram.com/vigneshvibes",
+      "icon": "siInstagram"
+    },
+    {
+      "slug": "github",
+      "name": "GitHub",
+      "url": "https://github.com/vigneshcode06",
+      "icon": "siGithub"
+    },
+    {
+      "slug": "linkedin",
+      "name": "LinkedIn",
+      "url": "https://linkedin.com/in/vigneshcode",
+      "icon": "fallback-linkedin"
+    },
+    {
+      "slug": "email",
+      "name": "Email",
+      "url": "mailto:vigneshg0624@gmail.com",
+      "icon": "fallback-envelope"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  },
+  "sizes": {
+    "fullWidth": 1280,
+    "halfWidth": 630,
+    "linkWidth": 300,
+    "readmeWidth": 900,
+    "headerHeight": 420,
+    "aboutHeight": 300,
+    "stackHeight": 390,
+    "statsHeight": 360,
+    "languagesHeight": 360,
+    "streakHeight": 420,
+    "projectsHeadingHeight": 140,
+    "projectHeight": 300,
+    "linkHeight": 100,
+    "footerHeight": 180,
+    "photoCell": 8,
+    "photoGap": 2,
+    "pixelCell": 11,
+    "pixelGap": 3
+  },
+  "animation": {
+    "cycleSeconds": 12,
+    "minimumSeconds": 10,
+    "maximumSeconds": 14,
+    "staggerSeconds": 0.006
+  },
+  "sampleData": {
+    "source": "sample",
+    "days": 365,
+    "seed": 202012,
+    "totals": {
+      "contributions": 1284,
+      "commits": 412,
+      "pullRequests": 38,
+      "issues": 26,
+      "stars": 87,
+      "repos": 14,
+      "followers": 120
+    },
+    "languages": [
+      { "name": "PHP", "size": 418000, "color": "#4F5D95" },
+      { "name": "Python", "size": 326000, "color": "#3572A5" },
+      { "name": "JavaScript", "size": 214000, "color": "#F1E05A" },
+      { "name": "HTML", "size": 142000, "color": "#E34C26" },
+      { "name": "CSS", "size": 98000, "color": "#563D7C" },
+      { "name": "Bash", "size": 56000, "color": "#89E051" }
+    ]
+  },
+  "languageColors": {
+    "Python": "#3572A5",
+    "PHP": "#4F5D95",
+    "JavaScript": "#F1E05A",
+    "HTML": "#E34C26",
+    "CSS": "#563D7C",
+    "MySQL": "#447AFF",
+    "Bash": "#89E051",
+    "Docker": "#2496ED",
+    "Kubernetes": "#326CE5",
+    "AWS": "#FF9900"
+  }
+}

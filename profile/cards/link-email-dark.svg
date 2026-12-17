@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="100" viewBox="0 0 300 100" role="img" aria-labelledby="card-title card-desc" style="--dur:13s;--stagger:0.006s">
+<title id="card-title">Email link</title>
+<desc id="card-desc">Link to Email</desc>
+<defs></defs>
+<style>
+@font-face{font-family:JM;src:url(data:font/woff2;base64,d09GMgABAAAAAAj4ABAAAAAAEWAAAAiaAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGi4bHhyDVAZgP1NUQVReAIEsEQgKkhCOdQtEAAE2AiQDgQQEIAWEPgcgDAcbaQ6jopwyTib7qwPeUGr8HjEQAhOCA0dQKKqqp4YqoDb7x5qBQ5h/gOlEnc06nOfD07bvz70DrM4AZmElleLMIKU95BsT4ylG4Ubjxo/tSONXBA/0h/oyFkVse85zsegc1XhAO8HWprGoVO7GCtb2RyZcYBJh5gegz7fbX19JRUCRYGSOm+8/1o+V0+ky4YDjr/1a/Q8RaS4h3ZAYQiO1/VL2dvZMMZOz6SRPTKefIdE0WRetVBJ0Iqu1ze4w2SVFbNJ50R/hzZsCAagBAEApESpEjhwEi0WoqRFaBQgCYFWrRmqBoShyKAD4PwBHskMSbWmYp3Y3opjy+IY0qONQEJWSOURc06XU2i6K55vza9BK4DjnQzNOkEsdqSX5hOIKnEeihGLFJI8elQiAyEGoUORIAaCjKpHIIBG1tJAihxSpKRMphMLP94IiipkZI3+Fca00bYhDk3wM0++jmuzPiSoe3yC8X+PQLQzqK/MK4qGsVBGHrwNynSSIIl/RAtIUlZevyT1rm0apMgwMcdDRZqID2ghQDoVSRw4gVIfS61BJdRWl+VzAnKSMIpokl0EJdJV2AAzC7mQEU4QHKORalyT2HagCeI3OSbH//G8f5qciXTqQne8r0Bz9FkBH+bmAkmIyrprQxdLyLgHw15I/yatoUfoqq2gkvwo6B4QpyGX+9F6ETiAjgDyAgTKZCQGieL1tDXQUj/339TAwsbDh+Q1JmbcobdOukwLcSUtWZS4RfsN+7Ed+6Ae+6yXPuMPtbnOr3sab3RRiXIQggSz/ej8EEdAI9A2YPQADAANSiQpCY3geiFAKJgyChLUK7AFBnawRx9VWsnXaMlaT11ZaqO0u0gz21FXqUrW6RGvU+o49OKUGamiGIm6XU2gQu+CQ7CnHye6HvQDV7BE/4IUXlCVsWRbxC48IYS/YyH4pjPyQjDhbTYy9463igOzdoo3cPqZ1B4Da6C915RNkD6fTxIgc1ghJsK1ZXHELTvVACxFOIcRyHelezn5KDuDa7OWUZW5iiqtmWKIBjrgzyiW45DE2zkJTmrtZp8gyZ24FV773x5WbqG3HJWC8qeXsdGZ+zzPbY6zPYj/eFuvK8EUtd/3iegjZq7a4L1LANdezNyQW0aMgG62xOKSMrOaCpuQcGbeApVkCl9PcsZsfr7gx1E1wk4V8GG/qxTC0W+KCV8heG09kZAtHEl8eUVCzR/5I2Y9GNdAQNVniFsBJgTpSg8wTXLLkQQ8+paCQEk2VJwhn1LDEr7wfUSsS2M0ssfSGsITtzM6P17xQSXEueWR7cBwmLnzTLK4vYVNkeR7FrxFUj09eeaGvMwDrrO4fv/w8l8vRemYhc1My09XWH+PCt+6SBn/UNt7GDErIfEv+2oCEf0vMJ4eG5xOxB+zmdxBwGIU2Uc4JZCKJmfVU9LRkOu93nkm/LcCP95lG7us2dvb8BHrinNE6LVwjWqd2tyvOZBZpQm7iHQ63X/Re6/X73A7e2SjTRGYRnYRZs2W67xreMjVrFk4e1xSfilsFob/X8pcFOad/d6xVbBZ4v7dX8As1StwWpEc7FtsCZL5Q6xn1+2Kpjend6dR6zDfq92gL0sdcA3JsvKnJ0ef3pr1DRofT6+PT/KfE5Lfkp9JFTcJwwB9JLSZ35GW3l7c5eD8/jZj05jkPSIr95yXMfEu+duXWHy09p8x16Vv/svpXLAzB5la//rfPS0V9DXHdoxLEllGx8KhH2dFj9Hnv7mjtae6wOIb5OyJ3NrxdXfWThrtCdzb+pLr6KbERJlvkgvh3Cnx2OxNnjJZp4QrRMiXE4kmGKeFKwTLtXBh1CwJ/BS8IbpfI0fDIUZlDasgblCeFrg6rq6nxF4dhbkwzEgoMTI1Nt4zOhG+Rj/2vvcX805aGs+8Jc0nN2GBoaDY+h+XgyKDfd6N0443yjd+RvuPr81wj4ffPNk+eun1btYGvvuyk7Ykz++jkm7NYZwVetM4Ina8/Nc0wI/KCdXaYOOQJDfXyvVLiESPcv6si1VWomj/6CSYnv/ebi8zTXb2i38WHgn0yERyzC2afOGsyTwneGoVTB4affH5Ywg23DVyse2iu7dW2PzzRuwtdmcCyy5kO2GvTP7hrWfikbuoUato9Cbt+MRBwpo+7AqP8cHSBZpSHA6Mz0/Jhc+vHLS0ftzZ/iC8eb0z8QMDt5ocUzoydGThuccyITr0cte6kPZ9XFlQqXW3ND1YthZXov7ZesP+cZFTm907xR4fWXa71oUeC9urGllsMQv/I0ClD83+NYLildb881690Ng+HWm3yfGY5urCyMxUYVLS3pyyb+tX2tjP0p+jPwIkV/A1NoS5bWJ/oSTrC4S5z8y/jh2fFpRdWBWIBdzDgOv9682BnuDNuivvC050CCQvTFX6/c7l+vKZWqq+XamvGQXPIBajUZY990Krs71+jwLKL8p9nGLzu99gsL//X8tOcA7dhCwDEgJaZXICD/30Z/hbR46b/AEyV//+8bg/9FgKgFUXu9eztTJ7nrzkM8wsAvv1+fAOc/OP188upkyaZHwFUKAAg8GODTMjh93Wzf+Vx/TWWJV7QkAHBOwZJmBSNwQzUmopmkKmdwxgNAfTDN5mv+v0v//+AFQCmO8N/B/z02wAQQL3LkeMpqOgR5jH0nAv2E0k8F8BL+Mcolaj2nVRK65NUhscVqQpdjqcqVRpKUenQkIsAaqUmihxykmfyZnG+fKmAZNO6lA1hu1LWpM1LWJS2ZNmuAYt2iXakpG3IGLZpw6ZukkVLTrQmZUfcoh0ZaVeLjkmP3sTIKF6qGxWjMxGB3aOVErmrzzybf0Xs04O2nGrHI3JUiUHodaJXsLgAyvoxO9C2YtF8rF5wIm9btmkHRdpyIul6S4aLnt6StBNh2ub0mH/t1vQVbNU/bl07xjrh/2VSGtH7ORJ2ig0AAA==) format('woff2');font-weight:400;font-style:normal}
+text{font-family:JM,monospace;fill:#FBF3EC}
+.p,.fade,.flip,.drop,.branch{transform-box:fill-box;transform-origin:center}
+.sweep{opacity:0}
+.branch{stroke-dasharray:260;stroke-dashoffset:0}
+@keyframes cell{0%,83%{opacity:1;transform:scale(1)}84%,90%{opacity:0;transform:scale(.3)}91%{opacity:0;transform:scale(.3)}93%,100%{opacity:1;transform:scale(1)}}
+@keyframes fade{0%,83%{opacity:1;transform:translateY(0)}84%,90%{opacity:0;transform:translateY(-6px)}91%{opacity:0;transform:translateY(-6px)}94%,100%{opacity:1;transform:translateY(0)}}
+@keyframes flip{0%,83%{opacity:1;transform:scaleX(1)}84%,90%{opacity:0;transform:scaleX(.05)}91%{opacity:0;transform:scaleX(.05)}94%,100%{opacity:1;transform:scaleX(1)}}
+@keyframes drop{0%,83%{opacity:1;transform:translateY(0)}84%,90%{opacity:0;transform:translateY(-16px)}91%{opacity:0;transform:translateY(-16px)}94%,100%{opacity:1;transform:translateY(0)}}
+@keyframes branch{0%,83%{stroke-dashoffset:0}84%,90%{stroke-dashoffset:260}91%{stroke-dashoffset:260}97%,100%{stroke-dashoffset:0}}
+@keyframes sweep{0%,92%{opacity:0;transform:translateX(-120%)}94%{opacity:.35}98%{opacity:0;transform:translateX(120%)}100%{opacity:0;transform:translateX(-120%)}}
+@media (prefers-reduced-motion:no-preference){
+.p{animation:cell var(--dur) linear infinite;animation-delay:calc(var(--i,0)*var(--stagger))}
+.fade{animation:fade var(--dur) linear infinite;animation-delay:calc(var(--i,0)*var(--stagger))}
+.flip{animation:flip var(--dur) linear infinite;animation-delay:calc(var(--i,0)*var(--stagger))}
+.drop{animation:drop var(--dur) linear infinite;animation-delay:calc(var(--i,0)*var(--stagger))}
+.branch{animation:branch var(--dur) linear infinite}
+.sweep{animation:sweep var(--dur) linear infinite}
+}
+@media (prefers-reduced-motion:reduce){
+.p,.fade,.flip,.drop,.branch,.sweep{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}
+.sweep{opacity:0!important}
+}
+</style>
+<rect x="1" y="1" width="298" height="98" rx="18" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<g transform="translate(18 18) scale(1.833)" color="#FBF3EC" class="fade" style="--i:0"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="74" y="44" font-size="18" fill="#FBF3EC" class="fade" style="--i:3">Email</text>
+<text x="74" y="68" font-size="11" fill="#A98F8B" class="fade" style="--i:5">vigneshg0624@gmail.com</text>
+</svg>
