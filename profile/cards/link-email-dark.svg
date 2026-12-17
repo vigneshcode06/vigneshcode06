@@ -29,7 +29,7 @@ text{font-family:JM,monospace;fill:#FBF3EC}
 }
 </style>
 <rect x="1" y="1" width="298" height="98" rx="18" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
-<g transform="translate(18 18) scale(1.833)" color="#FBF3EC" class="fade" style="--i:0"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(18 18) scale(1.833)" class="fade" style="--i:0"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="#FBF3EC" stroke-width="1.6"/><path d="M4 7l8 6 8-6" fill="none" stroke="#FBF3EC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
 <text x="74" y="44" font-size="18" fill="#FBF3EC" class="fade" style="--i:3">Email</text>
 <text x="74" y="68" font-size="11" fill="#A98F8B" class="fade" style="--i:5">vigneshg0624@gmail.com</text>
 </svg>
